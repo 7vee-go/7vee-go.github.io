@@ -1,0 +1,95 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: #183b2b;
+  background: #edf7ed;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: clamp(1rem, 3.6vw, 1.625rem) clamp(1rem, 5vw, 4.375rem) 2.25rem;
+  background: linear-gradient(105deg, #f5f9ee, #eef8ef 42%, #e9f6ef 73%, #edf7f2);
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: min(100%, 81.25rem);
+  min-height: 34.375rem;
+  margin: 0 auto;
+  padding: clamp(2rem, 7vw, 3.125rem) 1.25rem clamp(2.5rem, 8vw, 5.125rem);
+  border-radius: 1rem;
+  background: linear-gradient(125deg, #e6f5d8, #d7efd8 51%, #c9eadb);
+  text-align: center;
+}
+
+.brand {
+  display: grid;
+  place-items: center;
+  width: clamp(7.75rem, 26vw, 10rem);
+  aspect-ratio: 1;
+  padding: .75rem;
+  border: 2px solid #ffffffbd;
+  border-radius: 1rem;
+  background: #ffffff85;
+}
+
+.logo {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+h1 {
+  margin: 1.5rem 0 .625rem;
+  font-size: clamp(1.625rem, 4vw, 1.875rem);
+  line-height: 1.25;
+}
+
+p {
+  margin: 0;
+  line-height: 1.65;
+}
+
+.entries {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .875rem clamp(1rem, 2.25vw, 1.875rem);
+  width: 100%;
+  margin-top: auto;
+  padding-top: clamp(2.5rem, 8vw, 6rem);
+}
+
+.entry {
+  display: grid;
+  place-items: center;
+  width: min(100%, 11.25rem);
+  min-height: 3.25rem;
+  padding: .625rem 1rem;
+  border: 1px solid #235740;
+  border-radius: 999px;
+  background: #f8fdf8;
+  color: #235740;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.entry:hover { background: #e9f6e9; }
+.entry:focus-visible { outline: 3px solid #183b2b; outline-offset: 4px; }
+
+.entry-main {
+  background: #235740;
+  color: #f8fdf8;
+}
+
+.entry-main:hover { background: #184331; }
+
+@media (max-width: 32rem) {
+  .panel { min-height: 0; }
+  .entries { flex-direction: column; align-items: center; }
+}
